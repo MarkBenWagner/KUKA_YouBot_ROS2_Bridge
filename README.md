@@ -1,5 +1,6 @@
 # KUKA YouBot
-<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/c3600417-d44c-4217-9a5b-9e6c3b8e515e" />
+<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/c3600417-d44c-4217-9a5b-9e6c3b8e515e" />
+
 *Distributed ROS2 & Windows Integration System*
 
 ## Key Features
